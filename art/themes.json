@@ -1,0 +1,94 @@
+{
+  "light": [
+    {
+      "name": "Your theme",
+      "bg": "#ffffff",
+      "surface": "#ececf4",
+      "accent": "#6d69b8",
+      "fg": "#262735",
+      "muted": "#868792",
+      "k": "#6d69b8",
+      "s": "#b8698f",
+      "f": "#4f7fc0"
+    },
+    {
+      "name": "Catppuccin Latte",
+      "bg": "#eff1f5",
+      "surface": "#e6e9ef",
+      "accent": "#1e66f5",
+      "fg": "#4c4f69",
+      "muted": "#696c83",
+      "k": "#8839ef",
+      "s": "#fe640b",
+      "f": "#1e66f5"
+    },
+    {
+      "name": "Rosé Pine Dawn",
+      "bg": "#faf4ed",
+      "surface": "#fffaf3",
+      "accent": "#907aa9",
+      "fg": "#575279",
+      "muted": "#716c8d",
+      "k": "#286983",
+      "s": "#b4637a",
+      "f": "#907aa9"
+    },
+    {
+      "name": "Sakura",
+      "bg": "#feedf3",
+      "surface": "#f8e2e7",
+      "accent": "#df2d52",
+      "fg": "#564448",
+      "muted": "#665055",
+      "k": "#5e2180",
+      "s": "#006e93",
+      "f": "#006e93"
+    }
+  ],
+  "dark": [
+    {
+      "name": "Your theme",
+      "bg": "#191922",
+      "surface": "#2a2a38",
+      "accent": "#a59cd8",
+      "fg": "#ececf4",
+      "muted": "#868792",
+      "k": "#a59cd8",
+      "s": "#d892b4",
+      "f": "#86aee6"
+    },
+    {
+      "name": "Catppuccin Mocha",
+      "bg": "#1e1e2e",
+      "surface": "#181825",
+      "accent": "#89b4fa",
+      "fg": "#cdd6f4",
+      "muted": "#81869e",
+      "k": "#cba6f7",
+      "s": "#fab387",
+      "f": "#89b4fa"
+    },
+    {
+      "name": "Rosé Pine Moon",
+      "bg": "#232136",
+      "surface": "#2a273f",
+      "accent": "#c4a7e7",
+      "fg": "#e0def4",
+      "muted": "#908caa",
+      "k": "#3e8fb0",
+      "s": "#eb6f92",
+      "f": "#c4a7e7"
+    },
+    {
+      "name": "Tokyo Night Storm",
+      "bg": "#24283b",
+      "surface": "#1a1b26",
+      "accent": "#7aa2f7",
+      "fg": "#cbccd1",
+      "muted": "#8d90a7",
+      "k": "#bb9af7",
+      "s": "#ff9e64",
+      "f": "#7aa2f7"
+    }
+  ]
+}
