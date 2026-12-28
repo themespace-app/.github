@@ -6,9 +6,9 @@
   ],
   "repos": [
     { "name": "website", "group": "Use it", "drawing": "browser", "line": "Make, share and download themes", "link": "https://github.com/themespace-app/website" },
-    { "name": "browser-extension", "group": "Use it", "drawing": "page", "line": "Your theme on any website", "link": "https://github.com/themespace-app/website/tree/main/extension" },
-    { "name": "hub", "group": "Use it", "drawing": "groups", "line": "One theme for all your apps", "link": "https://github.com/themespace-app/website/tree/main/rust/themespace-cli" },
-    { "name": "vscode", "group": "Use it", "drawing": "editor", "line": "Pick themes inside VS Code", "link": "https://github.com/themespace-app/website/tree/main/vscode" },
+    { "name": "browser-extension", "group": "Use it", "drawing": "page", "line": "Your theme on any website", "link": "https://github.com/themespace-app/browser-extension" },
+    { "name": "hub", "group": "Use it", "drawing": "groups", "line": "One theme for all your apps", "link": "https://github.com/themespace-app/hub" },
+    { "name": "vscode", "group": "Use it", "drawing": "editor", "line": "Pick themes inside VS Code", "link": "https://github.com/themespace-app/vscode" },
     { "name": "core", "group": "Build with it", "drawing": "blocks", "line": "Theme panels for React, egui and GPUI", "link": "https://github.com/themespace-app/core" }
   ]
 }
