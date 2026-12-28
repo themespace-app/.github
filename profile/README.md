@@ -21,7 +21,7 @@
 ### Build with it
 
 <p>
-  <a href="https://github.com/themespace-app/website#whats-here"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/core-dark.svg"><img src="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/core-light.svg" width="412" alt="core: Theme panels for React, egui and GPUI"></picture></a>
+  <a href="https://github.com/themespace-app/core"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/core-dark.svg"><img src="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/core-light.svg" width="412" alt="core: Theme panels for React, egui and GPUI"></picture></a>
 </p>
 
 ### Inside your apps
