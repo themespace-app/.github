@@ -1,7 +1,7 @@
 {
   "facts": [
     { "name": "license", "label": "license", "message": "MIT" },
-    { "name": "themes", "label": "themes", "message": "425" },
+    { "name": "themes", "label": "themes", "message": "447" },
     { "name": "exports", "label": "export formats", "message": "47" }
   ],
   "repos": [
@@ -10,6 +10,19 @@
     { "name": "hub", "group": "Use it", "drawing": "groups", "line": "One theme for all your apps", "link": "https://github.com/themespace-app/hub" },
     { "name": "vscode", "group": "Use it", "drawing": "editor", "line": "Pick themes inside VS Code", "link": "https://github.com/themespace-app/vscode" },
     { "name": "themespace.nvim", "title": "for Neovim", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Neovim", "link": "https://github.com/themespace-app/themespace.nvim" },
+    { "name": "tmux-themespace", "title": "for tmux", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside tmux", "link": "https://github.com/themespace-app/tmux-themespace" },
+    { "name": "rofi-themespace", "title": "for Rofi", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Rofi", "link": "https://github.com/themespace-app/rofi-themespace" },
+    { "name": "lazygit-themespace", "title": "for Lazygit", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Lazygit", "link": "https://github.com/themespace-app/lazygit-themespace" },
+    { "name": "vim-themespace", "title": "for Vim", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Vim", "link": "https://github.com/themespace-app/vim-themespace" },
+    { "name": "micro-themespace", "title": "for micro", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside micro", "link": "https://github.com/themespace-app/micro-themespace" },
+    { "name": "themespace.yazi", "title": "for Yazi", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Yazi", "link": "https://github.com/themespace-app/themespace.yazi" },
+    { "name": "kitty-themespace", "title": "for kitty", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside kitty", "link": "https://github.com/themespace-app/kitty-themespace" },
+    { "name": "themespace.wezterm", "title": "for WezTerm", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside WezTerm", "link": "https://github.com/themespace-app/themespace.wezterm" },
+    { "name": "zellij-themespace", "title": "for Zellij", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Zellij", "link": "https://github.com/themespace-app/zellij-themespace" },
+    { "name": "sublime-themespace", "title": "for Sublime Text", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Sublime Text", "link": "https://github.com/themespace-app/sublime-themespace" },
+    { "name": "obsidian-themespace", "title": "for Obsidian", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Obsidian", "link": "https://github.com/themespace-app/obsidian-themespace" },
+    { "name": "opencode-themespace", "title": "for OpenCode", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside OpenCode", "link": "https://github.com/themespace-app/opencode-themespace" },
+    { "name": "claude-code-themespace", "title": "for Claude Code", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Claude Code", "link": "https://github.com/themespace-app/claude-code-themespace" },
     { "name": "core", "group": "Build with it", "drawing": "blocks", "line": "Theme panels for React, egui and GPUI", "link": "https://github.com/themespace-app/core" }
   ]
 }

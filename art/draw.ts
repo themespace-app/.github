@@ -150,6 +150,4 @@ writeFileSync(join(out, "..", "README.md"), [
   `<p>\n${facts.map((f) => "  " + link(HOME[f.name], picture(`badges/${f.name}`, `${f.label}: ${f.message}`, 'height="22"'))).join("\n")}\n</p>\n`,
   `**[Make a theme](https://themespace.app)** · [Explore themes](https://themespace.app/explore) · [Chrome](https://chromewebstore.google.com/detail/bkhigolhjhhjfohjplegkgiaeplnigbk) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/themespace-companion/)\n`,
   ...groups,
-  `### More apps\n\nThe hub adds a theme picker to each of these. Each gets its own repo, soon.\n\n` +
-    `Claude Code · kitty · Lazygit · micro · Obsidian · OpenCode · Rofi · Sublime Text · tmux · Vim · WezTerm · Yazi · Zellij\n`,
 ].join("\n"));
