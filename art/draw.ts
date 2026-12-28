@@ -5,7 +5,7 @@ import { join } from "node:path";
 
 type Mode = "light" | "dark";
 type Theme = Record<"name" | "bg" | "surface" | "accent" | "fg" | "muted" | "k" | "s" | "f", string>;
-type Repo = { name: string; group: string; drawing: string; line: string; link?: string };
+type Repo = { name: string; /** For its banner, if not its name. */ title?: string; group: string; drawing: string; line: string; link?: string };
 
 const read = (file: string) => JSON.parse(readFileSync(join(import.meta.dirname, file), "utf8"));
 const { facts, repos }: { facts: { name: string; label: string; message: string }[]; repos: Repo[] } = read("repos.json");
@@ -103,8 +103,8 @@ function front(mode: Mode) {
 }
 function banner(mode: Mode, repo: Repo) {
   const p = PAGE[mode];
-  return svg(880, 120, `ThemeSpace ${repo.name}: ${repo.line}`, still(mode),
-    panel(mode, 880, 120) + at(36, 41, mark(mode, PANEL[mode])) + text(92, 57, 26, p.quiet, `ThemeSpace <tspan fill="${p.text}">${repo.name}</tspan>`, 'font-weight="700" letter-spacing="-0.5"') +
+  return svg(880, 120, `ThemeSpace ${repo.title ?? repo.name}: ${repo.line}`, still(mode),
+    panel(mode, 880, 120) + at(36, 41, mark(mode, PANEL[mode])) + text(92, 57, 26, p.quiet, `ThemeSpace <tspan fill="${p.text}">${repo.title ?? repo.name}</tspan>`, 'font-weight="700" letter-spacing="-0.5"') +
     text(92, 82, 15, p.quiet, repo.line) + at(744, 27, small[repo.drawing], 1.4));
 }
 function card(mode: Mode, repo: Repo) {
@@ -150,6 +150,6 @@ writeFileSync(join(out, "..", "README.md"), [
   `<p>\n${facts.map((f) => "  " + link(HOME[f.name], picture(`badges/${f.name}`, `${f.label}: ${f.message}`, 'height="22"'))).join("\n")}\n</p>\n`,
   `**[Make a theme](https://themespace.app)** · [Explore themes](https://themespace.app/explore) · [Chrome](https://chromewebstore.google.com/detail/bkhigolhjhhjfohjplegkgiaeplnigbk) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/themespace-companion/)\n`,
   ...groups,
-  `### Inside your apps\n\nThe hub adds a theme picker to each of these. Each gets its own repo, soon.\n\n` +
-    `Claude Code · kitty · Lazygit · micro · Neovim · Obsidian · OpenCode · Rofi · Sublime Text · tmux · Vim · WezTerm · Yazi · Zellij\n`,
+  `### More apps\n\nThe hub adds a theme picker to each of these. Each gets its own repo, soon.\n\n` +
+    `Claude Code · kitty · Lazygit · micro · Obsidian · OpenCode · Rofi · Sublime Text · tmux · Vim · WezTerm · Yazi · Zellij\n`,
 ].join("\n"));

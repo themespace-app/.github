@@ -18,14 +18,20 @@
   <a href="https://github.com/themespace-app/vscode"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/vscode-dark.svg"><img src="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/vscode-light.svg" width="412" alt="vscode: Pick themes inside VS Code"></picture></a>
 </p>
 
+### In your apps
+
+<p>
+  <a href="https://github.com/themespace-app/themespace.nvim"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/themespace.nvim-dark.svg"><img src="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/themespace.nvim-light.svg" width="412" alt="themespace.nvim: Pick themes inside Neovim"></picture></a>
+</p>
+
 ### Build with it
 
 <p>
   <a href="https://github.com/themespace-app/core"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/core-dark.svg"><img src="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/core-light.svg" width="412" alt="core: Theme panels for React, egui and GPUI"></picture></a>
 </p>
 
-### Inside your apps
+### More apps
 
 The hub adds a theme picker to each of these. Each gets its own repo, soon.
 
-Claude Code · kitty · Lazygit · micro · Neovim · Obsidian · OpenCode · Rofi · Sublime Text · tmux · Vim · WezTerm · Yazi · Zellij
+Claude Code · kitty · Lazygit · micro · Obsidian · OpenCode · Rofi · Sublime Text · tmux · Vim · WezTerm · Yazi · Zellij

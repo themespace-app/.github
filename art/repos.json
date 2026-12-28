@@ -9,6 +9,7 @@
     { "name": "browser-extension", "group": "Use it", "drawing": "page", "line": "Your theme on any website", "link": "https://github.com/themespace-app/browser-extension" },
     { "name": "hub", "group": "Use it", "drawing": "groups", "line": "One theme for all your apps", "link": "https://github.com/themespace-app/hub" },
     { "name": "vscode", "group": "Use it", "drawing": "editor", "line": "Pick themes inside VS Code", "link": "https://github.com/themespace-app/vscode" },
+    { "name": "themespace.nvim", "title": "for Neovim", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Neovim", "link": "https://github.com/themespace-app/themespace.nvim" },
     { "name": "core", "group": "Build with it", "drawing": "blocks", "line": "Theme panels for React, egui and GPUI", "link": "https://github.com/themespace-app/core" }
   ]
 }
