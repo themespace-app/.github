@@ -23,6 +23,8 @@
     { "name": "obsidian-themespace", "title": "for Obsidian", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Obsidian", "link": "https://github.com/themespace-app/obsidian-themespace" },
     { "name": "opencode-themespace", "title": "for OpenCode", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside OpenCode", "link": "https://github.com/themespace-app/opencode-themespace" },
     { "name": "claude-code-themespace", "title": "for Claude Code", "group": "In your apps", "drawing": "editor", "line": "Pick themes inside Claude Code", "link": "https://github.com/themespace-app/claude-code-themespace" },
-    { "name": "core", "group": "Build with it", "drawing": "blocks", "line": "Theme panels for React, egui and GPUI", "link": "https://github.com/themespace-app/core" }
+    { "name": "core", "group": "Build with it", "drawing": "blocks", "line": "Theme panels for React, egui and GPUI", "link": "https://github.com/themespace-app/core" },
+    { "name": "themes", "group": "Build with it", "drawing": "groups", "line": "Every theme that comes with ThemeSpace", "link": "https://github.com/themespace-app/themes" },
+    { "name": "fonts", "group": "Build with it", "drawing": "page", "line": "The fonts a theme can name", "link": "https://github.com/themespace-app/fonts" }
   ]
 }

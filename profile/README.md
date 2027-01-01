@@ -41,4 +41,6 @@
 
 <p>
   <a href="https://github.com/themespace-app/core"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/core-dark.svg"><img src="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/core-light.svg" width="412" alt="core: Theme panels for React, egui and GPUI"></picture></a>
+  <a href="https://github.com/themespace-app/themes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/themes-dark.svg"><img src="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/themes-light.svg" width="412" alt="themes: Every theme that comes with ThemeSpace"></picture></a>
+  <a href="https://github.com/themespace-app/fonts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/fonts-dark.svg"><img src="https://raw.githubusercontent.com/themespace-app/.github/main/profile/assets/cards/fonts-light.svg" width="412" alt="fonts: The fonts a theme can name"></picture></a>
 </p>
